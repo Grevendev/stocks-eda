@@ -1,4 +1,4 @@
-# Stcoks Daily Price - Exploratory Data Analysis (EDA)
+# Stocks Daily Price - Exploratory Data Analysis (EDA)
 
 This repository contains a Jupyter Notebook that performs a complete exploratory data analysis (EDA) on the **Stocks Daily Price** dataset.
 The goal of the notebook is to explore large-scale historical stock price data, clean and validate it, compute derived metrics and visualize trends for the most actively traded symbols.
